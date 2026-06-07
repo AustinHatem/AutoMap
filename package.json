@@ -1,0 +1,37 @@
+{
+  "name": "automap",
+  "version": "1.0.0",
+  "description": "Cinematic 3D map sequences rendered programmatically via Remotion + Mapbox GL + Deck.gl",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "render": "remotion render CinematicMapSequence out/cinematic-map.mp4",
+    "render:swangle": "remotion render CinematicMapSequence out/cinematic-map.mp4 --gl=swangle",
+    "render:still": "remotion still CinematicMapSequence out/still.png --frame=180",
+    "upgrade": "remotion upgrade",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@deck.gl/core": "^9.1.0",
+    "@deck.gl/extensions": "^9.1.0",
+    "@deck.gl/layers": "^9.1.0",
+    "@deck.gl/mapbox": "^9.1.0",
+    "@remotion/cli": "^4.0.260",
+    "mapbox-gl": "^3.8.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-map-gl": "^7.1.8",
+    "remotion": "^4.0.260"
+  },
+  "devDependencies": {
+    "@types/mapbox-gl": "^3.4.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

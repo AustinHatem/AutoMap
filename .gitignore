@@ -1,0 +1,49 @@
+# ── Dependencies ────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ── Build & output ─────────────────────────────────────────────
+out/
+dist/
+build/
+.remotion/
+.cache/
+*.tsbuildinfo
+
+# ── Rendered video ─────────────────────────────────────────────
+*.mp4
+*.mov
+*.webm
+
+# ── Environment / secrets ──────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Editor & OS ────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Logs ───────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Personal media (kept local, not pushed) ────────────────────
+public/abby_2.jpg
+
+# ── Remotion Studio session state ──────────────────────────────
+.studio
